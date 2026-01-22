@@ -3,39 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İtibar Koruma Kaydı</title>
+    <title>Bilge Adam Reis</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
-        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 500px; text-align: center; }
-        h1 { color: #2c3e50; font-size: 24px; }
-        p { color: #7f8c8d; line-height: 1.6; }
-        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; }
-        button { background-color: #3498db; color: white; border: none; padding: 12px 20px; border-radius: 6px; cursor: pointer; width: 100%; font-size: 16px; transition: 0.3s; }
-        button:hover { background-color: #2980b9; }
-        .privacy-note { font-size: 12px; color: #bdc3c7; margin-top: 20px; }
+        /* Tasarımda küçük bir iyileştirme: Buton tıklandığında geri bildirim hissi için */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; }
+        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 500px; text-align: center; width: 100%; }
+        h1 { color: #2c3e50; font-size: 24px; margin-bottom: 20px; }
+        p { color: #7f8c8d; line-height: 1.6; font-size: 15px; }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+        button { background-color: #3498db; color: white; border: none; padding: 14px 20px; border-radius: 6px; cursor: pointer; width: 100%; font-size: 16px; transition: 0.3s; margin-top: 10px; font-weight: bold; }
+        button:hover { background-color: #2980b9; transform: translateY(-1px); }
+        .privacy-note { font-size: 12px; color: #bdc3c7; margin-top: 25px; border-top: 1px solid #eee; pt: 15px; }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h1>Dijital İtibar Koruması</h1>
-    <p>Bu alan adı, <strong>[Ünlü Kişinin İsmi]</strong> markasını korumak amacıyla iyi niyetle tescil edilmiştir.</p>
-    <p>Kötü niyetli kullanımı önlemek için saklanan bu adresi, hak sahibine veya resmi temsilcilerine ücretsiz devretmeye hazırım.</p>
+    <h1>bilgeadamreis.com Emin Ellerde</h1>
+    
+    <p>Bu alan adı, <strong>Bilge Adam Reis</strong> ismini korumak amacıyla iyi niyetle rezerve edilmiştir.</p>
+    <p>Kötü niyetli kullanımı önlemek adına güvende tutulan bu adres ile ilgili iletişime geçmek için aşağıdaki formu kullanabilirsiniz.</p>
 
     <form action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="BURAYA-ANAHTAR-GELECEK">
+        <input type="hidden" name="access_key" value="c0cd9ee3-7f2d-4063-8624-5db2b0bfa5ef">
         
+        <input type="hidden" name="subject" value="Domain Devri Hakkında İletişim">
+
         <input type="text" name="name" placeholder="Adınız / Ünvanınız" required>
         <input type="email" name="email" placeholder="E-posta Adresiniz" required>
-        <textarea name="message" rows="4" placeholder="Mesajınız" required></textarea>
+        <textarea name="message" rows="5" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
         
         <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
-        <button type="submit">İletişime Geç</button>
+        <button type="submit">Mesajı Gönder</button>
     </form>
 
     <div class="privacy-note">
-        Mesajınız güvenli bir köprü üzerinden iletilir, iletişim bilgileriniz 3. taraflarla paylaşılmaz.
+        Mesajınız uçtan uca güvenli bir sistem üzerinden iletilir. İletişim bilgileriniz asla üçüncü taraflarla paylaşılmaz ve ticari amaçla kullanılmaz.
     </div>
 </div>
 
